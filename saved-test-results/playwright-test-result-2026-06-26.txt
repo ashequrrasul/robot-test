@@ -1,0 +1,38 @@
+
+> playwright-orangehrm-tests@1.0.0 test
+> playwright test
+
+
+Running 1 test using 1 worker
+
+  x  1 [chromium] › tests\orangehrm-dashboard.spec.ts:7:7 › OrangeHRM dashboard › logs in and verifies the dashboard widgets are visible (38.6s)
+
+
+  1) [chromium] › tests\orangehrm-dashboard.spec.ts:7:7 › OrangeHRM dashboard › logs in and verifies the dashboard widgets are visible 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: expect(page).toHaveURL(expected) failed
+
+    Expected pattern: /\/web\/index\.php\/dashboard\/index/
+    Received string:  ""
+
+
+      18 |
+      19 |     await test.step('Confirm the dashboard loaded', async () => {
+    > 20 |       await expect(page).toHaveURL(/\/web\/index\.php\/dashboard\/index/);
+         |                          ^
+      21 |       await expect(page.getByRole('heading', { name: /dashboard/i })).toBeVisible();
+      22 |     });
+      23 |
+        at C:\Users\Hp\Documents\playwright\tests\orangehrm-dashboard.spec.ts:20:26
+        at C:\Users\Hp\Documents\playwright\tests\orangehrm-dashboard.spec.ts:19:5
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\orangehrm-dashboard-Orange-6a255-shboard-widgets-are-visible-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\orangehrm-dashboard-Orange-6a255-shboard-widgets-are-visible-chromium\error-context.md
+
+  1 failed
+    [chromium] › tests\orangehrm-dashboard.spec.ts:7:7 › OrangeHRM dashboard › logs in and verifies the dashboard widgets are visible 
